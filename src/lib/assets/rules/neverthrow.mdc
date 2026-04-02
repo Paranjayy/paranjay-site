@@ -1,0 +1,9 @@
+---
+description: When handling errors, use the `neverthrow` library to handle errors.
+globs: *.ts,**/*.ts
+alwaysApply: false
+---
+
+# neverthrow guidelines
+Prefer `Result<T, E>` and `ResultAsync<T, E>` over `try/catch`. 
+Use `.match()`, `.unwrapOr()`, and `.andThen()` for flow control.

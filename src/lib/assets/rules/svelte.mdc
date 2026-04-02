@@ -1,0 +1,13 @@
+---
+description: When writing code for svelte (.svelte or .svelte.ts files) make sure to do the following.
+globs: **/*.svelte,**/*.svelte.ts,*.svelte,*.svelte.ts,*.remote.ts,**/*.remote.ts
+alwaysApply: false
+---
+
+# Svelte 5 Guidelines
+- use svelte 5 runes ($state, $derived, $effect, $props)
+- use onclick instead of on:click
+- treat props as read-only unless using $bindable
+- snippets over slots
+- Boundary for errors
+- Lucide icons from @lucide/svelte

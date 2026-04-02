@@ -1,0 +1,25 @@
+---
+description: Guidelines and best practices for building Convex projects, including database schema design, queries, mutations, and real-world examples
+globs: **/*.ts,**/*.js,**/*.svelte,**/*.svelte.ts
+alwaysApply: false
+---
+
+# Convex guidelines
+
+## Function guidelines
+
+### New function syntax
+
+- ALWAYS use the new function syntax for Convex functions. For example:
+
+```typescript
+import { query } from './_generated/server';
+import { v } from 'convex/values';
+export const f = query({
+	args: {},
+	handler: async (ctx, args) => {
+		// Function body
+	}
+});
+```
+... (rest of Convex rules from Ben's source)

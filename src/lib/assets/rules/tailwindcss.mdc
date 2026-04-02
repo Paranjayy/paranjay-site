@@ -1,0 +1,13 @@
+---
+description: When writing code for tailwind css make sure to do the following.
+globs: *.css,**/*.css,*.svelte,**/*.svelte
+alwaysApply: false
+---
+
+# Tailwind CSS v4
+- configuration is in CSS using @theme
+- import tailwindcss using @import 'tailwindcss'
+- use native CSS cascade layers
+- use @utility for custom utilities
+- remove deprecated utilities (bg-opacity, etc.)
+- use oklch or variables for color values

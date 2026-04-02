@@ -1,0 +1,10 @@
+{
+	"/": [],
+	"/karabiner": [],
+	"/macos": [],
+	"/og": [],
+	"/sponsors": [],
+	"/sv/rules": [
+		"src/routes/sv/rules/+server.ts"
+	]
+}

@@ -1,0 +1,28 @@
+import adapter from '@sveltejs/adapter-vercel';
+import { vitePreprocess } from '@sveltejs/vite-plugin-svelte';
+
+/** @type {import('@sveltejs/kit').Config} */
+const config = {
+	preprocess: vitePreprocess(),
+
+	kit: {
+		adapter: adapter({
+			runtime: 'nodejs24.x',
+			images: {
+				sizes: [640, 828, 1200, 1920],
+				formats: ['image/avif', 'image/webp'],
+				minimumCacheTTL: 300
+			}
+		}),
+		experimental: {
+			remoteFunctions: true
+		}
+	},
+	compilerOptions: {
+		experimental: {
+			async: true
+		}
+	}
+};
+
+export default config;
